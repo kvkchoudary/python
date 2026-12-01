@@ -1,0 +1,333 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="CSI Reconciliation" id="csi">
+    <mxGraphModel dx="5926" dy="1606" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2300" pageHeight="1650" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="boundary" parent="1" style="rounded=1;fillColor=#f8fafc;strokeColor=#2563eb;strokeWidth=2;verticalAlign=top;spacingTop=12;fontStyle=1;fontSize=22;html=1;" value="PySpark – CSI Reconciliation Process" vertex="1">
+          <mxGeometry height="720" width="1680" x="40" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="DC" parent="1" style="rounded=1;fillColor=#f1f5f9;strokeColor=#64748b;whiteSpace=wrap;html=1;fontStyle=1;fontSize=16;align=center;verticalAlign=middle;" value="Data Catalog" vertex="1">
+          <mxGeometry height="80" width="240" x="350" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="HV" parent="1" style="shape=cylinder3;boundedLbl=1;fillColor=#f1f5f9;strokeColor=#64748b;whiteSpace=wrap;html=1;fontStyle=1;fontSize=16;align=center;verticalAlign=middle;" value="NuraRec Hive DB" vertex="1">
+          <mxGeometry height="100" width="240" x="760" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="OR" parent="1" style="shape=cylinder3;boundedLbl=1;fillColor=#f1f5f9;strokeColor=#64748b;whiteSpace=wrap;html=1;fontStyle=1;fontSize=16;align=center;verticalAlign=middle;" value="Olympus Artery Oracle DB" vertex="1">
+          <mxGeometry height="100" width="260" x="1260" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="A" parent="1" style="rounded=1;fillColor=#dbeafe;strokeColor=#2563eb;whiteSpace=wrap;html=1;fontStyle=1;fontSize=16;align=center;verticalAlign=middle;" value="Retrieve DC CSI List" vertex="1">
+          <mxGeometry height="60" width="260" x="490" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="B" parent="1" style="rounded=1;fillColor=#dbeafe;strokeColor=#2563eb;whiteSpace=wrap;html=1;fontStyle=1;fontSize=16;align=center;verticalAlign=middle;" value="Retrieve NR CSI List" vertex="1">
+          <mxGeometry height="60" width="260" x="1010" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="C" parent="1" style="rounded=1;fillColor=#1e40af;strokeColor=#1e3a8a;fontColor=#ffffff;strokeWidth=3;whiteSpace=wrap;html=1;fontStyle=1;fontSize=16;align=center;verticalAlign=middle;" value="CSI Reconciliation" vertex="1">
+          <mxGeometry height="70" width="300" x="730" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="D" parent="1" style="rounded=1;fillColor=#dbeafe;strokeColor=#2563eb;whiteSpace=wrap;html=1;fontStyle=1;fontSize=16;align=center;verticalAlign=middle;" value="Common CSIs" vertex="1">
+          <mxGeometry height="60" width="260" x="100" y="490" as="geometry" />
+        </mxCell>
+        <mxCell id="E" parent="1" style="rounded=1;fillColor=#dbeafe;strokeColor=#2563eb;whiteSpace=wrap;html=1;fontStyle=1;fontSize=16;align=center;verticalAlign=middle;" value="NR Only CSIs" vertex="1">
+          <mxGeometry height="60" width="260" x="750" y="490" as="geometry" />
+        </mxCell>
+        <mxCell id="F" parent="1" style="rounded=1;fillColor=#dbeafe;strokeColor=#2563eb;whiteSpace=wrap;html=1;fontStyle=1;fontSize=16;align=center;verticalAlign=middle;" value="DC Only CSIs" vertex="1">
+          <mxGeometry height="60" width="260" x="1390" y="490" as="geometry" />
+        </mxCell>
+        <mxCell id="G" parent="1" style="rhombus;fillColor=#dbeafe;strokeColor=#2563eb;whiteSpace=wrap;html=1;fontStyle=1;fontSize=16;align=center;verticalAlign=middle;" value="ADS Designation Matches?" vertex="1">
+          <mxGeometry height="100" width="260" x="100" y="610" as="geometry" />
+        </mxCell>
+        <mxCell id="H" parent="1" style="rounded=1;fillColor=#dbeafe;strokeColor=#2563eb;whiteSpace=wrap;html=1;fontStyle=1;fontSize=16;align=center;verticalAlign=middle;" value="No Action" vertex="1">
+          <mxGeometry height="60" width="145" x="65" y="790" as="geometry" />
+        </mxCell>
+        <mxCell id="I" parent="1" style="rounded=1;fillColor=#fff7ed;strokeColor=#d97706;dashed=1;whiteSpace=wrap;html=1;fontStyle=1;fontSize=16;align=center;verticalAlign=middle;" value="Remediation – TBD" vertex="1">
+          <mxGeometry height="60" width="190" x="235" y="790" as="geometry" />
+        </mxCell>
+        <mxCell id="J" parent="1" style="rhombus;fillColor=#dbeafe;strokeColor=#2563eb;whiteSpace=wrap;html=1;fontStyle=1;fontSize=16;align=center;verticalAlign=middle;" value="Part of TRACING and Data Volume Present?" vertex="1">
+          <mxGeometry height="120" width="300" x="470" y="600" as="geometry" />
+        </mxCell>
+        <mxCell id="K" parent="1" style="rhombus;fillColor=#dbeafe;strokeColor=#2563eb;whiteSpace=wrap;html=1;fontStyle=1;fontSize=16;align=center;verticalAlign=middle;" value="Part of META?" vertex="1">
+          <mxGeometry height="100" width="240" x="930" y="610" as="geometry" />
+        </mxCell>
+        <mxCell id="JT" parent="1" style="rounded=1;fillColor=#fff7ed;strokeColor=#d97706;dashed=1;whiteSpace=wrap;html=1;fontStyle=1;fontSize=16;align=center;verticalAlign=middle;" value="Action – TBD" vertex="1">
+          <mxGeometry height="60" width="155" x="440" y="790" as="geometry" />
+        </mxCell>
+        <mxCell id="KT" parent="1" style="rounded=1;fillColor=#fff7ed;strokeColor=#d97706;dashed=1;whiteSpace=wrap;html=1;fontStyle=1;fontSize=16;align=center;verticalAlign=middle;" value="Action – TBD" vertex="1">
+          <mxGeometry height="60" width="150" x="940" y="790" as="geometry" />
+        </mxCell>
+        <mxCell id="RM" parent="1" style="rounded=1;fillColor=#fff7ed;strokeColor=#d97706;dashed=1;whiteSpace=wrap;html=1;fontStyle=1;fontSize=16;align=center;verticalAlign=middle;" value="Remove CSI from NR – Mechanism TBD" vertex="1">
+          <mxGeometry height="70" width="240" x="1120" y="790" as="geometry" />
+        </mxCell>
+        <mxCell id="L" parent="1" style="rhombus;fillColor=#dbeafe;strokeColor=#2563eb;whiteSpace=wrap;html=1;fontStyle=1;fontSize=16;align=center;verticalAlign=middle;" value="CSI Available in Olympus Artery?" vertex="1">
+          <mxGeometry height="120" width="260" x="1390" y="600" as="geometry" />
+        </mxCell>
+        <mxCell id="N" parent="1" style="rounded=1;fillColor=#dbeafe;strokeColor=#2563eb;whiteSpace=wrap;html=1;fontStyle=1;fontSize=16;align=center;verticalAlign=middle;" value="Initiate SME Data Validation" vertex="1">
+          <mxGeometry height="70" width="155" x="1380" y="790" as="geometry" />
+        </mxCell>
+        <mxCell id="M" parent="1" style="rounded=1;fillColor=#dbeafe;strokeColor=#2563eb;whiteSpace=wrap;html=1;fontStyle=1;fontSize=16;align=center;verticalAlign=middle;" value="Initiate META Setup" vertex="1">
+          <mxGeometry height="70" width="150" x="1550" y="790" as="geometry" />
+        </mxCell>
+        <mxCell id="JM" parent="1" style="rounded=1;fillColor=#dcfce7;strokeColor=#16a34a;whiteSpace=wrap;html=1;fontStyle=1;fontSize=16;align=center;verticalAlign=middle;" value="Jira Management Component&lt;br&gt;Check Existing Jira / Prevent Duplicates" vertex="1">
+          <mxGeometry height="65" width="280" x="650" y="970" as="geometry" />
+        </mxCell>
+        <mxCell id="JR" parent="1" style="rounded=1;fillColor=#dcfce7;strokeColor=#16a34a;whiteSpace=wrap;html=1;fontStyle=1;fontSize=16;align=center;verticalAlign=middle;" value="Jira" vertex="1">
+          <mxGeometry height="60" width="200" x="690" y="1080" as="geometry" />
+        </mxCell>
+        <mxCell id="DM" parent="1" style="rhombus;fillColor=#dcfce7;strokeColor=#16a34a;whiteSpace=wrap;html=1;fontStyle=1;fontSize=16;align=center;verticalAlign=middle;" value="Data Manager Decision&lt;br&gt;(in Jira)" vertex="1">
+          <mxGeometry height="110" width="260" x="660" y="1190" as="geometry" />
+        </mxCell>
+        <mxCell id="SME" parent="1" style="rhombus;fillColor=#dcfce7;strokeColor=#16a34a;whiteSpace=wrap;html=1;fontStyle=1;fontSize=16;align=center;verticalAlign=middle;" value="NR SME – Data Valid for Purpose?&lt;br&gt;(Decision in Jira)" vertex="1">
+          <mxGeometry height="110" width="240" x="1360" y="970" as="geometry" />
+        </mxCell>
+        <mxCell id="TR" parent="1" style="rounded=1;fillColor=#dbeafe;strokeColor=#2563eb;whiteSpace=wrap;html=1;fontStyle=1;fontSize=16;align=center;verticalAlign=middle;" value="Initiate TRACING Setup" vertex="1">
+          <mxGeometry height="65" width="220" x="1250" y="1140" as="geometry" />
+        </mxCell>
+        <mxCell id="ST" parent="1" style="rounded=1;fillColor=#fff7ed;strokeColor=#d97706;dashed=1;whiteSpace=wrap;html=1;fontStyle=1;fontSize=16;align=center;verticalAlign=middle;" value="Action – TBD" vertex="1">
+          <mxGeometry height="65" width="180" x="1510" y="1140" as="geometry" />
+        </mxCell>
+        <mxCell id="AI" parent="1" style="rounded=1;fillColor=#dcfce7;strokeColor=#16a34a;whiteSpace=wrap;html=1;fontStyle=1;fontSize=16;align=center;verticalAlign=middle;" value="Autoflow / AutoMap AI Capability" vertex="1">
+          <mxGeometry height="75" width="340" x="1330" y="1320" as="geometry" />
+        </mxCell>
+        <mxCell id="e30" edge="1" parent="1" source="DC" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontStyle=1;fontSize=13;endArrow=block;endFill=1;labelBackgroundColor=#ffffff;" target="A" value="REST API – Retrieve CSI List">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e31" edge="1" parent="1" source="HV" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontStyle=1;fontSize=13;endArrow=block;endFill=1;labelBackgroundColor=#ffffff;" target="B" value="Spark SQL – Retrieve CSI List">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e32" edge="1" parent="1" source="A" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontStyle=1;fontSize=13;endArrow=block;endFill=1;labelBackgroundColor=#ffffff;" target="C" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e33" edge="1" parent="1" source="B" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontStyle=1;fontSize=13;endArrow=block;endFill=1;labelBackgroundColor=#ffffff;" target="C" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e34" edge="1" parent="1" source="C" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontStyle=1;fontSize=13;endArrow=block;endFill=1;labelBackgroundColor=#ffffff;" target="D" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e35" edge="1" parent="1" source="C" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontStyle=1;fontSize=13;endArrow=block;endFill=1;labelBackgroundColor=#ffffff;" target="E" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e36" edge="1" parent="1" source="C" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontStyle=1;fontSize=13;endArrow=block;endFill=1;labelBackgroundColor=#ffffff;" target="F" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e37" edge="1" parent="1" source="D" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontStyle=1;fontSize=13;endArrow=block;endFill=1;labelBackgroundColor=#ffffff;" target="G" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e38" edge="1" parent="1" source="E" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontStyle=1;fontSize=13;endArrow=block;endFill=1;labelBackgroundColor=#ffffff;" target="J" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e39" edge="1" parent="1" source="E" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontStyle=1;fontSize=13;endArrow=block;endFill=1;labelBackgroundColor=#ffffff;" target="K" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e40" edge="1" parent="1" source="F" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontStyle=1;fontSize=13;endArrow=block;endFill=1;labelBackgroundColor=#ffffff;" target="L" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e41" edge="1" parent="1" source="G" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontStyle=1;fontSize=13;endArrow=block;endFill=1;labelBackgroundColor=#ffffff;" target="H" value="Yes">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e42" edge="1" parent="1" source="G" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontStyle=1;fontSize=13;endArrow=block;endFill=1;labelBackgroundColor=#ffffff;" target="I" value="No">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e43" edge="1" parent="1" source="J" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontStyle=1;fontSize=13;endArrow=block;endFill=1;labelBackgroundColor=#ffffff;" target="JT" value="No">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e44" edge="1" parent="1" source="K" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontStyle=1;fontSize=13;endArrow=block;endFill=1;labelBackgroundColor=#ffffff;" target="KT" value="Yes">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e45" edge="1" parent="1" source="K" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontStyle=1;fontSize=13;endArrow=block;endFill=1;labelBackgroundColor=#ffffff;" target="RM" value="No">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e46" edge="1" parent="1" source="L" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontStyle=1;fontSize=13;endArrow=block;endFill=1;labelBackgroundColor=#ffffff;" target="N" value="Yes">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e47" edge="1" parent="1" source="L" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontStyle=1;fontSize=13;endArrow=block;endFill=1;labelBackgroundColor=#ffffff;" target="M" value="No">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e48" edge="1" parent="1" source="JM" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontStyle=1;fontSize=13;endArrow=block;endFill=1;labelBackgroundColor=#ffffff;" target="JR" value="Create / Assign or Check Status">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e49" edge="1" parent="1" source="JR" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontStyle=1;fontSize=13;endArrow=block;endFill=1;labelBackgroundColor=#ffffff;" target="DM" value="Assigned to DC SME">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e50" edge="1" parent="1" source="N" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontStyle=1;fontSize=13;endArrow=block;endFill=1;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.85;entryY=0;" target="JM" value="REST API – Data Validation Request">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1458" y="885" />
+              <mxPoint x="888" y="885" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e51" edge="1" parent="1" source="SME" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontStyle=1;fontSize=13;endArrow=block;endFill=1;labelBackgroundColor=#ffffff;" target="TR" value="Approved">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e52" edge="1" parent="1" source="SME" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontStyle=1;fontSize=13;endArrow=block;endFill=1;labelBackgroundColor=#ffffff;" target="ST" value="Rejected">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e53" edge="1" parent="1" source="TR" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontStyle=1;fontSize=13;endArrow=block;endFill=1;labelBackgroundColor=#ffffff;" target="AI" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e54" edge="1" parent="1" source="J" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontStyle=1;fontSize=13;endArrow=block;endFill=1;labelBackgroundColor=#ffffff;exitX=0.7;exitY=1;entryX=0.2;entryY=0;" target="JM" value="Yes – REST API">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="680" y="750" />
+              <mxPoint x="680" y="940" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e55" edge="1" parent="1" source="HV" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontStyle=1;fontSize=13;endArrow=block;endFill=1;labelBackgroundColor=#ffffff;dashed=1;startArrow=block;exitX=0;exitY=0.7;entryX=0;entryY=0.5;" target="J" value="Spark SQL">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="450" y="150" />
+              <mxPoint x="450" y="660" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e56" edge="1" parent="1" source="HV" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontStyle=1;fontSize=13;endArrow=block;endFill=1;labelBackgroundColor=#ffffff;dashed=1;startArrow=block;exitX=1;exitY=0.7;entryX=1;entryY=0.5;" target="K" value="Spark SQL">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1190" y="150" />
+              <mxPoint x="1190" y="660" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e57" edge="1" parent="1" source="OR" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontStyle=1;fontSize=13;endArrow=block;endFill=1;labelBackgroundColor=#ffffff;startArrow=block;exitX=1;exitY=0.5;entryX=1;entryY=0.5;" target="L" value="Oracle SQL Query">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1740" y="80" />
+              <mxPoint x="1740" y="660" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e58" edge="1" parent="1" source="DM" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontStyle=1;fontSize=13;endArrow=block;endFill=1;labelBackgroundColor=#ffffff;exitX=0;exitY=0.5;entryX=0;entryY=0.5;" target="DC" value="Approved – Add CSI">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="20" y="1245" />
+              <mxPoint x="20" y="80" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e59" edge="1" parent="1" source="DM" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontStyle=1;fontSize=13;endArrow=block;endFill=1;labelBackgroundColor=#ffffff;dashed=1;exitX=1;exitY=0.5;entryX=1;entryY=0.85;" target="JM" value="Rejected – Notify">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="945" y="1245" />
+              <mxPoint x="945" y="1025" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e60" edge="1" parent="1" source="M" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontStyle=1;fontSize=13;endArrow=block;endFill=1;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;entryX=1;entryY=0.5;" target="AI" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1740" y="825" />
+              <mxPoint x="1740" y="1357" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="autosys" parent="1" style="rounded=1;fillColor=#dcfce7;strokeColor=#16a34a;whiteSpace=wrap;html=1;fontStyle=1;fontSize=16;align=center;verticalAlign=middle;" value="AutoSys Job – Weekly" vertex="1">
+          <mxGeometry height="65" width="245" x="65" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="postgres" parent="1" style="shape=cylinder3;boundedLbl=1;fillColor=#f1f5f9;strokeColor=#64748b;whiteSpace=wrap;html=1;fontStyle=1;fontSize=16;align=center;verticalAlign=middle;strokeWidth=3;fontSize=18;" value="PostgreSQL DB&lt;br&gt;DC CSI Snapshot (1 Week)&lt;br&gt;Jira Status, Decisions &amp; History (Separate Retention)" vertex="1">
+          <mxGeometry height="160" width="340" x="70" y="1200" as="geometry" />
+        </mxCell>
+        <mxCell id="approval" parent="1" style="rhombus;fillColor=#dcfce7;strokeColor=#16a34a;whiteSpace=wrap;html=1;fontStyle=1;fontSize=16;align=center;verticalAlign=middle;" value="SME Approval of Proposed Setup?" vertex="1">
+          <mxGeometry height="120" width="300" x="1350" y="1460" as="geometry" />
+        </mxCell>
+        <mxCell id="new1" edge="1" parent="1" source="autosys" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontStyle=1;fontSize=13;endArrow=block;endFill=1;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0;entryY=0.5;" target="C" value="Invoke PySpark">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="185" y="405" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="new2" edge="1" parent="1" source="C" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontStyle=1;fontSize=13;endArrow=block;endFill=1;labelBackgroundColor=#ffffff;exitX=0;exitY=0.5;entryX=0;entryY=0.5;" target="postgres" value="Persist DC CSI Snapshot">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="730" y="405" />
+              <mxPoint x="45" y="405" />
+              <mxPoint x="45" y="1280" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="new3" edge="1" parent="1" source="AI" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontStyle=1;fontSize=13;endArrow=block;endFill=1;labelBackgroundColor=#ffffff;" target="approval" value="Proposed TRACING / META Setup">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="new4" edge="1" parent="1" source="approval" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontStyle=1;fontSize=13;endArrow=block;endFill=1;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;entryX=0.5;entryY=0;" target="HV" value="Approved – Load Configuration">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="2130" y="1520" />
+              <mxPoint x="2130" y="15" />
+              <mxPoint x="880" y="15" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="new5" edge="1" parent="1" source="postgres" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontStyle=1;fontSize=13;endArrow=block;endFill=1;labelBackgroundColor=#ffffff;exitX=0;exitY=0.2;entryX=0.6;entryY=1;dashed=1;" target="HV" value="Archive DC CSI List">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="35" y="1232" />
+              <mxPoint x="35" y="155" />
+              <mxPoint x="904" y="155" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nr_sme" parent="1" style="rounded=1;fillColor=#dcfce7;strokeColor=#16a34a;whiteSpace=wrap;html=1;fontStyle=1;fontSize=16;align=center;verticalAlign=middle;" value="NuraRec SME&lt;br&gt;Linked Removal Jira" vertex="1">
+          <mxGeometry height="65" width="240" x="980" y="1080" as="geometry" />
+        </mxCell>
+        <mxCell id="dashboard" parent="1" style="rounded=1;fillColor=#dcfce7;strokeColor=#16a34a;whiteSpace=wrap;html=1;fontStyle=1;fontSize=16;align=center;verticalAlign=middle;strokeWidth=3;fontSize=18;" value="Workflow Management Dashboard&lt;br&gt;Current Jira Status (Read Only)" vertex="1">
+          <mxGeometry height="100" width="340" x="70" y="1450" as="geometry" />
+        </mxCell>
+        <mxCell id="jira_rules" parent="1" style="rounded=1;fillColor=#dbeafe;strokeColor=#2563eb;whiteSpace=wrap;html=1;fontStyle=1;fontSize=16;align=center;verticalAlign=middle;" value="Weekly Jira Check&lt;br&gt;Open / In Progress: No Action&lt;br&gt;Closed – Approved, CSI Still Missing: New Jira&lt;br&gt;Rejected: Track NR Removal" vertex="1">
+          <mxGeometry height="135" width="340" x="70" y="990" as="geometry" />
+        </mxCell>
+        <mxCell id="v3_rules" edge="1" parent="1" source="JM" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontStyle=1;fontSize=13;endArrow=block;endFill=1;labelBackgroundColor=#ffffff;exitX=0;exitY=0.5;entryX=1;entryY=0.5;dashed=1;endArrow=none;" target="jira_rules" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="530" y="1002" />
+              <mxPoint x="530" y="1057" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="v3_status" edge="1" parent="1" source="JR" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontStyle=1;fontSize=13;endArrow=block;endFill=1;labelBackgroundColor=#ffffff;exitX=0;exitY=0.5;entryX=0;entryY=0.8;dashed=1;startArrow=block;" target="JM" value="Webhook / Polling">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="610" y="1110" />
+              <mxPoint x="610" y="1022" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="v3_assign" edge="1" parent="1" source="JM" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontStyle=1;fontSize=13;endArrow=block;endFill=1;labelBackgroundColor=#ffffff;exitX=1;exitY=0.25;entryX=0.5;entryY=0;" target="nr_sme" value="Create Linked Jira">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1100" y="986" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="v3_remove" edge="1" parent="1" source="nr_sme" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontStyle=1;fontSize=13;endArrow=block;endFill=1;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;entryX=0.5;entryY=1;" target="RM" value="Remove / Close Jira">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1240" y="1112" />
+              <mxPoint x="1240" y="900" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="v3_db" edge="1" parent="1" source="JM" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontStyle=1;fontSize=13;endArrow=block;endFill=1;labelBackgroundColor=#ffffff;exitX=0;exitY=0.77;entryX=1;entryY=0.5;startArrow=block;" target="postgres" value="Synchronize Jira Status / Decisions">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="610" y="1020" />
+              <mxPoint x="610" y="1280" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="v3_ui" edge="1" parent="1" source="postgres" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontStyle=1;fontSize=13;endArrow=block;endFill=1;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="dashboard" value="Pull Current Jira Status">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v4_sme_jira" edge="1" parent="1" source="JR" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontStyle=1;fontSize=13;endArrow=block;endFill=1;labelBackgroundColor=#ffffff;exitX=1;exitY=0.15;entryX=0;entryY=0.5;" target="SME" value="Assign Validation Jira to NR SME">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="950" y="1055" />
+              <mxPoint x="1300" y="1055" />
+              <mxPoint x="1300" y="1025" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

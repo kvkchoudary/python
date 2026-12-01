@@ -1,0 +1,25 @@
+Table Name: dc_csi_snapshot
+Column Name	Data Type	Constraint	Description
+id	BIGINT	PRIMARY KEY, IDENTITY	Auto-generated sequential identifier
+csi_id	VARCHAR(50)	NOT NULL	CSI identifier
+system_name	VARCHAR(255)	NOT NULL	System name received from DC
+ads_designation	VARCHAR(100)	NULLABLE	ADS designation received from DC
+snapshot_date	DATE	NOT NULL	Date of inventory snapshot
+reconciliation_run_id	UUID	NOT NULL	Unique reconciliation execution identifier
+created_at	TIMESTAMPTZ	NOT NULL	Record creation timestamp
+created_by	VARCHAR(100)	NOT NULL	Process or service account that created the record
+
+
+
+
+Steps to open the architecture diagram:
+
+Download the attached .drawio file.
+
+Navigate to https://app.diagrams.net/
+
+Select Device as the storage location, if prompted.
+
+Go to File → Open From → Device.
+
+Select the downloaded .drawio file.
