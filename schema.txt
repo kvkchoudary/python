@@ -1,0 +1,151 @@
+2. Table 1 – Data Catalog CSI Snapshot
+Table name: dc_csi_snapshot
+
+Stores the CSI inventory retrieved through the Data Catalog REST API.
+Column Name	Data Type	Constraint	Description
+id	BIGINT	PK, IDENTITY	Auto-generated ID
+run_id	UUID	NOT NULL	Reconciliation execution ID
+csi_id	VARCHAR(50)	NOT NULL	CSI identifier
+system_name	VARCHAR(255)	NOT NULL	System name
+ads_designation	VARCHAR(100)	NULLABLE	ADS designation
+created_by	VARCHAR(100)	NOT NULL	Created by
+created_at	TIMESTAMPTZ	NOT NULL	Created timestamp
+updated_by	VARCHAR(100)	NULLABLE	Updated by
+updated_at	TIMESTAMPTZ	NULLABLE	Updated timestamp
+
+
+3. Table 2 – Data Catalog PDA Snapshot
+Table name: dc_pda_snapshot
+
+Stores the PDA inventory retrieved through the Data Catalog REST API.
+Column Name	Data Type	Constraint	Description
+id	BIGINT	PK, IDENTITY	Auto-generated ID
+run_id	UUID	NOT NULL	Reconciliation execution ID
+pda_id	VARCHAR(100)	NOT NULL	PDA identifier
+pda_name	VARCHAR(255)	NOT NULL	PDA name
+enterprise_glossary_id	VARCHAR(100)	NULLABLE	Enterprise glossary identifier
+enterprise_glossary_name	VARCHAR(500)	NULLABLE	Enterprise glossary name
+endpoint_name	VARCHAR(255)	NULLABLE	Endpoint name
+created_by	VARCHAR(100)	NOT NULL	Created by
+created_at	TIMESTAMPTZ	NOT NULL	Created timestamp
+updated_by	VARCHAR(100)	NULLABLE	Updated by
+updated_at	TIMESTAMPTZ	NULLABLE	Updated timestamp
+
+
+4. Table 3 – CSI Reconciliation Result
+Table name: csi_reconciliation_result
+
+This table stores the complete reconciliation output, including matching records and discrepancies.
+
+I recommend maintaining two separate attributes to represent the reconciliation outcome:
+- reconciliation_category – Determines where the CSI exists.
+- metadata_match_status – Determines whether the metadata matches between the two systems.
+Table schema
+Column Name	Data Type	Description
+id	BIGINT	Sequence-generated primary key
+run_id	UUID	Reconciliation execution ID
+csi_id	VARCHAR(50)	Common reconciliation identifier
+reconciliation_category	VARCHAR(30)	COMMON, NR_ONLY or DC_ONLY
+metadata_match_status	VARCHAR(30)	MATCHED, MISMATCHED or NOT_APPLICABLE
+NuraRec attributes		
+nr_csi_id	VARCHAR(50)	NuraRec CSI identifier
+nr_system_name	VARCHAR(255)	NuraRec system name
+nr_ads_designation	VARCHAR(100)	NuraRec ADS designation
+Data Catalog attributes		
+dc_csi_id	VARCHAR(50)	Data Catalog CSI identifier
+dc_system_name	VARCHAR(255)	Data Catalog system name
+dc_ads_designation	VARCHAR(100)	Data Catalog ADS designation
+Additional attributes		
+mismatch_details	JSONB	Details of mismatched attributes
+Audit attributes		
+created_by	VARCHAR(100)	Created by
+created_at	TIMESTAMPTZ	Created timestamp
+updated_by	VARCHAR(100)	Updated by
+updated_at	TIMESTAMPTZ	Updated timestamp
+
+Reconciliation categories
+Category	NR Attributes	DC Attributes
+COMMON	Populated	Populated
+NR_ONLY	Populated	NULL
+DC_ONLY	NULL	Populated
+
+
+5. Table 4 – PDA Reconciliation Result
+Table name: pda_reconciliation_result
+
+This follows exactly the same design pattern as CSI reconciliation, except that we compare PDA metadata attributes.
+Table schema
+Column Name	Data Type	Description
+id	BIGINT	Sequence-generated primary key
+run_id	UUID	Reconciliation execution ID
+pda_id	VARCHAR(100)	Common reconciliation identifier
+reconciliation_category	VARCHAR(30)	COMMON, NR_ONLY or DC_ONLY
+metadata_match_status	VARCHAR(30)	Metadata comparison outcome
+NuraRec attributes		
+nr_pda_id	VARCHAR(100)	NR PDA identifier
+nr_pda_name	VARCHAR(255)	NR PDA name
+nr_enterprise_glossary_id	VARCHAR(100)	NR glossary identifier
+nr_enterprise_glossary_name	VARCHAR(500)	NR glossary name
+nr_endpoint_name	VARCHAR(255)	NR endpoint name
+Data Catalog attributes		
+dc_pda_id	VARCHAR(100)	DC PDA identifier
+dc_pda_name	VARCHAR(255)	DC PDA name
+dc_enterprise_glossary_id	VARCHAR(100)	DC glossary identifier
+dc_enterprise_glossary_name	VARCHAR(500)	DC glossary name
+dc_endpoint_name	VARCHAR(255)	DC endpoint name
+Additional attributes		
+mismatch_details	JSONB	Details of mismatched attributes
+Audit attributes		
+created_by	VARCHAR(100)	Created by
+created_at	TIMESTAMPTZ	Created timestamp
+updated_by	VARCHAR(100)	Updated by
+updated_at	TIMESTAMPTZ	Updated timestamp
+
+
+6. Table 5 – Jira Management
+Table name: reconciliation_jira
+
+This is a common table for both CSI and PDA reconciliation use cases.
+
+I agree with your suggestion to store CSI and PDA metadata in a JSONB column. However, I strongly recommend keeping the entity type and entity identifier as separate relational columns. This makes searching, filtering and duplicate Jira prevention much easier.
+Table schema
+Column Name	Data Type	Description
+Identification		
+id	BIGINT	Sequence-generated primary key
+run_id	UUID	Execution that triggered Jira creation
+correlation_id	UUID	Groups related Jira tickets across runs
+entity_type	VARCHAR(20)	CSI or PDA
+entity_id	VARCHAR(100)	CSI ID or PDA ID
+entity_details	JSONB	CSI or PDA metadata at Jira creation
+reconciliation_category	VARCHAR(30)	COMMON, NR_ONLY or DC_ONLY
+action_type	VARCHAR(100)	Purpose of Jira creation
+Jira attributes		
+jira_issue_id	VARCHAR(50)	Jira internal identifier
+jira_key	VARCHAR(50)	Jira ticket number
+previous_jira_id	BIGINT	Reference to previous Jira record
+jira_summary	VARCHAR(500)	Jira summary
+jira_status	VARCHAR(100)	Current Jira status
+jira_status_category	VARCHAR(30)	Normalized Jira status category
+assigned_team	VARCHAR(50)	DATA_CATALOG or NURAREC
+assignee	VARCHAR(255)	Jira assignee
+assigned_at	TIMESTAMPTZ	Latest assignment timestamp
+jira_created_at	TIMESTAMPTZ	Jira creation timestamp
+jira_updated_at	TIMESTAMPTZ	Jira last updated timestamp
+jira_closed_at	TIMESTAMPTZ	Jira closure timestamp
+SME decision attributes		
+decision	VARCHAR(30)	PENDING, APPROVED, REJECTED or NOT_REQUIRED
+decision_by	VARCHAR(255)	SME who made the decision
+decision_at	TIMESTAMPTZ	Decision timestamp
+decision_comments	TEXT	Reason for approval or rejection
+jira_comments	JSONB	Jira comments with author and timestamps
+Reconciliation verification		
+resolution_status	VARCHAR(30)	Actual discrepancy resolution status
+last_verified_run_id	UUID	Latest run that verified the discrepancy
+last_verified_at	TIMESTAMPTZ	Last verification timestamp
+resolved_at	TIMESTAMPTZ	Verified resolution timestamp
+Synchronization and audit		
+last_synced_at	TIMESTAMPTZ	Last successful Jira synchronization
+created_by	VARCHAR(100)	Created by
+created_at	TIMESTAMPTZ	Created timestamp
+updated_by	VARCHAR(100)	Updated by
+updated_at	TIMESTAMPTZ	Updated timestamp
