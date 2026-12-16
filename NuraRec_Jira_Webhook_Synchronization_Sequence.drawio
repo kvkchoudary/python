@@ -1,0 +1,113 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="2 - Jira webhook synchronization" id="0">
+    <mxGraphModel dx="1492" dy="771" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="56" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e8f1fb;strokeColor=#4776a8;fontColor=#172b4d;fontSize=14;fontStyle=1;" value="SME" vertex="1">
+          <mxGeometry height="45" width="160" x="20" y="25" as="geometry" />
+        </mxCell>
+        <mxCell id="57" parent="1" style="shape=line;direction=south;strokeColor=#94a3b8;dashed=1;" value="" vertex="1">
+          <mxGeometry height="525" width="1" x="100" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="58" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e8f1fb;strokeColor=#4776a8;fontColor=#172b4d;fontSize=14;fontStyle=1;" value="Atlassian Jira" vertex="1">
+          <mxGeometry height="45" width="160" x="353.3333333333333" y="25" as="geometry" />
+        </mxCell>
+        <mxCell id="59" parent="1" style="shape=line;direction=south;strokeColor=#94a3b8;dashed=1;" value="" vertex="1">
+          <mxGeometry height="525" width="1" x="433.3333333333333" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="60" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e8f1fb;strokeColor=#4776a8;fontColor=#172b4d;fontSize=14;fontStyle=1;" value="Jira Management Comp" vertex="1">
+          <mxGeometry height="45" width="160" x="686.6666666666666" y="25" as="geometry" />
+        </mxCell>
+        <mxCell id="61" parent="1" style="shape=line;direction=south;strokeColor=#94a3b8;dashed=1;" value="" vertex="1">
+          <mxGeometry height="525" width="1" x="766.6666666666666" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="62" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e8f1fb;strokeColor=#4776a8;fontColor=#172b4d;fontSize=14;fontStyle=1;" value="PostgreSQL" vertex="1">
+          <mxGeometry height="45" width="160" x="1020" y="25" as="geometry" />
+        </mxCell>
+        <mxCell id="63" parent="1" style="shape=line;direction=south;strokeColor=#94a3b8;dashed=1;" value="" vertex="1">
+          <mxGeometry height="525" width="1" x="1100" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="64" parent="1" style="opacity=0;" value="" vertex="1">
+          <mxGeometry height="1" width="1" x="100" y="105" as="geometry" />
+        </mxCell>
+        <mxCell id="65" parent="1" style="opacity=0;" value="" vertex="1">
+          <mxGeometry height="1" width="1" x="433.3333333333333" y="105" as="geometry" />
+        </mxCell>
+        <mxCell id="66" edge="1" parent="1" source="64" style="html=1;endArrow=block;endFill=1;strokeColor=#475569;fontSize=12;labelBackgroundColor=#ffffff;" target="65" value="Modify Jira issue">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="67" parent="1" style="opacity=0;" value="" vertex="1">
+          <mxGeometry height="1" width="1" x="433.3333333333333" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="68" parent="1" style="opacity=0;" value="" vertex="1">
+          <mxGeometry height="1" width="1" x="766.6666666666666" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="69" edge="1" parent="1" source="67" style="html=1;endArrow=block;endFill=1;strokeColor=#475569;fontSize=12;labelBackgroundColor=#ffffff;" target="68" value="POST webhook event">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="70" parent="1" style="opacity=0;" value="" vertex="1">
+          <mxGeometry height="1" width="1" x="766.6666666666666" y="215" as="geometry" />
+        </mxCell>
+        <mxCell id="71" parent="1" style="opacity=0;" value="" vertex="1">
+          <mxGeometry height="1" width="1" x="1100" y="215" as="geometry" />
+        </mxCell>
+        <mxCell id="73" parent="1" style="opacity=0;" value="" vertex="1">
+          <mxGeometry height="1" width="1" x="1100" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="74" parent="1" style="opacity=0;" value="" vertex="1">
+          <mxGeometry height="1" width="1" x="766.6666666666666" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="76" parent="1" style="opacity=0;" value="" vertex="1">
+          <mxGeometry height="1" width="1" x="766.6666666666666" y="325" as="geometry" />
+        </mxCell>
+        <mxCell id="77" parent="1" style="opacity=0;" value="" vertex="1">
+          <mxGeometry height="1" width="1" x="433.3333333333333" y="325" as="geometry" />
+        </mxCell>
+        <mxCell id="78" edge="1" parent="1" style="html=1;endArrow=block;endFill=1;strokeColor=#475569;fontSize=12;labelBackgroundColor=#ffffff;dashed=1;" value="HTTP 200 OK">
+          <mxGeometry relative="1" x="0.001" y="-10" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="766.3366669999999" y="260" as="sourcePoint" />
+            <mxPoint x="434.00333300000005" y="260" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="79" parent="1" style="opacity=0;" value="" vertex="1">
+          <mxGeometry height="1" width="1" x="766.6666666666666" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="80" parent="1" style="opacity=0;" value="" vertex="1">
+          <mxGeometry height="1" width="1" x="433.3333333333333" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="81" edge="1" parent="1" source="79" style="html=1;endArrow=block;endFill=1;strokeColor=#475569;fontSize=12;labelBackgroundColor=#ffffff;" target="80" value="GET latest Jira details (async)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="82" parent="1" style="opacity=0;" value="" vertex="1">
+          <mxGeometry height="1" width="1" x="433.3333333333333" y="435" as="geometry" />
+        </mxCell>
+        <mxCell id="83" parent="1" style="opacity=0;" value="" vertex="1">
+          <mxGeometry height="1" width="1" x="766.6666666666666" y="435" as="geometry" />
+        </mxCell>
+        <mxCell id="84" edge="1" parent="1" source="82" style="html=1;endArrow=block;endFill=1;strokeColor=#475569;fontSize=12;labelBackgroundColor=#ffffff;dashed=1;" target="83" value="Current issue details">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="85" parent="1" style="opacity=0;" value="" vertex="1">
+          <mxGeometry height="1" width="1" x="766.6666666666666" y="490" as="geometry" />
+        </mxCell>
+        <mxCell id="86" parent="1" style="opacity=0;" value="" vertex="1">
+          <mxGeometry height="1" width="1" x="1100" y="490" as="geometry" />
+        </mxCell>
+        <mxCell id="87" edge="1" parent="1" source="85" style="html=1;endArrow=block;endFill=1;strokeColor=#475569;fontSize=12;labelBackgroundColor=#ffffff;" target="86" value="Update if changed; increment version">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="88" parent="1" style="opacity=0;" value="" vertex="1">
+          <mxGeometry height="1" width="1" x="1100" y="545" as="geometry" />
+        </mxCell>
+        <mxCell id="89" parent="1" style="opacity=0;" value="" vertex="1">
+          <mxGeometry height="1" width="1" x="766.6666666666666" y="545" as="geometry" />
+        </mxCell>
+        <mxCell id="90" edge="1" parent="1" source="88" style="html=1;endArrow=block;endFill=1;strokeColor=#475569;fontSize=12;labelBackgroundColor=#ffffff;dashed=1;" target="89" value="Commit successful">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

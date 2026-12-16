@@ -1,0 +1,88 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Architecture" id="0">
+    <mxGraphModel dx="1502" dy="640" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#ffffff;fontSize=14;fontSize=23;" value="&lt;b&gt;NuraRec – Reconciliation and Jira Management Architecture&lt;/b&gt;" vertex="1">
+          <mxGeometry height="45" width="1040" x="20" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="rec" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=14;" value="&lt;b&gt;CSI / PDA Reconciliation Process&lt;/b&gt;" vertex="1">
+          <mxGeometry height="75" width="230" x="80" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="checks" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=14;" value="&lt;b&gt;Validation Checks&lt;/b&gt;&lt;br&gt;SQL / Business Rules" vertex="1">
+          <mxGeometry height="75" width="270" x="400" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="llm" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=14;" value="&lt;b&gt;LLM – Gemini&lt;/b&gt;&lt;br&gt;Recommended action + confidence score" vertex="1">
+          <mxGeometry height="75" width="270" x="760" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="db" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f3e8ff;strokeColor=#9673a6;fontSize=14;verticalAlign=top;fontSize=18;spacingTop=10;" value="&lt;b&gt;PostgreSQL Database&lt;/b&gt;" vertex="1">
+          <mxGeometry height="155" width="580" x="250" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="actions" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=14;" value="&lt;b&gt;Recommended Actions&lt;/b&gt;&lt;br&gt;CSI/PDA, Validation checks output,&lt;div&gt;Action • Confidence score•&amp;nbsp;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="85" width="260" x="270" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="jira_db" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=14;" value="&lt;b&gt;Jira Management&lt;/b&gt;&lt;br&gt;Issue ID • Status • Assignee&lt;br&gt;Version •••••" vertex="1">
+          <mxGeometry height="85" width="260" x="550" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="backend" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e5f5ef;strokeColor=#438d78;fontSize=14;verticalAlign=top;fontSize=18;spacingTop=10;" value="&lt;b&gt;Jira Management Comp – Spring Boot&lt;/b&gt;" vertex="1">
+          <mxGeometry height="210" width="580" x="250" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="rest" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=14;" value="Dashboard REST APIs" vertex="1">
+          <mxGeometry height="45" width="260" x="270" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="client" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=14;" value="Jira REST API Client" vertex="1">
+          <mxGeometry height="45" width="260" x="550" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="exec" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=14;" value="Action Execution Service" vertex="1">
+          <mxGeometry height="45" width="260" x="270" y="615" as="geometry" />
+        </mxCell>
+        <mxCell id="hook" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=14;" value="Jira Webhook Receiver" vertex="1">
+          <mxGeometry height="45" width="260" x="550" y="615" as="geometry" />
+        </mxCell>
+        <mxCell id="lock" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=14;" value="&lt;b&gt;Version validation / optimistic locking&lt;/b&gt;" vertex="1">
+          <mxGeometry height="32" width="540" x="270" y="675" as="geometry" />
+        </mxCell>
+        <mxCell id="ui" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=14;" value="&lt;b&gt;Workflow Dashboard&lt;/b&gt;&lt;br&gt;Review recommendations&lt;br&gt;Create Jira / submit actions&lt;br&gt;&lt;br&gt;&lt;font color=&quot;#b91c1c&quot;&gt;409 Conflict → Refresh and review&lt;/font&gt;" vertex="1">
+          <mxGeometry height="130" width="420" x="30" y="825" as="geometry" />
+        </mxCell>
+        <mxCell id="jira" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=14;" value="&lt;b&gt;Atlassian Jira&lt;/b&gt;&lt;br&gt;Existing project • nurarec-managed label&lt;br&gt;SMEs update issues" vertex="1">
+          <mxGeometry height="130" width="420" x="630" y="825" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="rec" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#64748b;fontSize=12;labelBackgroundColor=#ffffff;" target="checks" value="1. Reconcile">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="checks" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#64748b;fontSize=12;labelBackgroundColor=#ffffff;" target="llm" value="2. Check results">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#64748b;fontSize=12;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;" target="db" value="3. Persist recommendation">
+          <mxGeometry relative="1" x="-0.5361" as="geometry">
+            <Array as="points">
+              <mxPoint x="880" y="222.5" />
+              <mxPoint x="380" y="222.5" />
+            </Array>
+            <mxPoint x="880" y="175" as="sourcePoint" />
+            <mxPoint x="380" y="270" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="backend" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#64748b;fontSize=12;labelBackgroundColor=#ffffff;exitX=0.776;exitY=0;startArrow=block;startFill=1;exitDx=0;exitDy=0;exitPerimeter=0;" value="Read / write; increment version on change">
+          <mxGeometry relative="1" x="0.6573" as="geometry">
+            <mxPoint x="670" y="430" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="ui" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#2563eb;fontSize=12;labelBackgroundColor=#ffffff;exitX=0.35;exitY=0;entryX=0;entryY=0.35;startArrow=block;startFill=1;" target="backend" value="4. GET data + version / 5. Submit action + version">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" edge="1" parent="1" source="backend" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#0d9488;fontSize=12;labelBackgroundColor=#ffffff;exitX=1;exitY=0.25;entryX=0.8;entryY=0;" target="jira" value="6. Create / GET/Update issue">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e7" edge="1" parent="1" source="jira" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#0d9488;fontSize=12;labelBackgroundColor=#ffffff;exitX=0.2;exitY=0;entryX=1;entryY=0.75;" target="backend" value="7. Webhook on change">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="note" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#aaaaaa;fontSize=14;fontSize=13;" value="&lt;b&gt;Design:&lt;/b&gt; No WebSocket or SSE initially. Reject stale requests with HTTP 409. For critical actions, verify current Jira state before execution; webhook delays can leave DB temporarily stale." vertex="1">
+          <mxGeometry height="65" width="1020" x="30" y="985" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

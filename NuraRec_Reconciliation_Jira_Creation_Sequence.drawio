@@ -1,0 +1,166 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="1 - Reconciliation and Jira creation" id="0">
+    <mxGraphModel dx="2134" dy="1103" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="920" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e8f1fb;strokeColor=#4776a8;fontColor=#172b4d;fontSize=14;fontStyle=1;" value="Post Recon Validation checks&amp;nbsp;" vertex="1">
+          <mxGeometry height="45" width="160" x="20" y="25" as="geometry" />
+        </mxCell>
+        <mxCell id="3" parent="1" style="shape=line;direction=south;strokeColor=#94a3b8;dashed=1;" value="" vertex="1">
+          <mxGeometry height="800" width="1" x="100" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e8f1fb;strokeColor=#4776a8;fontColor=#172b4d;fontSize=14;fontStyle=1;" value="LLM" vertex="1">
+          <mxGeometry height="45" width="160" x="220" y="25" as="geometry" />
+        </mxCell>
+        <mxCell id="5" parent="1" style="shape=line;direction=south;strokeColor=#94a3b8;dashed=1;" value="" vertex="1">
+          <mxGeometry height="800" width="1" x="300" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e8f1fb;strokeColor=#4776a8;fontColor=#172b4d;fontSize=14;fontStyle=1;" value="PostgreSQL" vertex="1">
+          <mxGeometry height="45" width="160" x="420" y="25" as="geometry" />
+        </mxCell>
+        <mxCell id="7" parent="1" style="shape=line;direction=south;strokeColor=#94a3b8;dashed=1;" value="" vertex="1">
+          <mxGeometry height="800" width="1" x="500" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e8f1fb;strokeColor=#4776a8;fontColor=#172b4d;fontSize=14;fontStyle=1;" value="Jira Management Comp" vertex="1">
+          <mxGeometry height="45" width="160" x="620" y="25" as="geometry" />
+        </mxCell>
+        <mxCell id="9" parent="1" style="shape=line;direction=south;strokeColor=#94a3b8;dashed=1;" value="" vertex="1">
+          <mxGeometry height="800" width="1" x="700" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="10" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e8f1fb;strokeColor=#4776a8;fontColor=#172b4d;fontSize=14;fontStyle=1;" value="Dashboard UI" vertex="1">
+          <mxGeometry height="45" width="160" x="820" y="25" as="geometry" />
+        </mxCell>
+        <mxCell id="11" parent="1" style="shape=line;direction=south;strokeColor=#94a3b8;dashed=1;" value="" vertex="1">
+          <mxGeometry height="800" width="1" x="900" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="12" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e8f1fb;strokeColor=#4776a8;fontColor=#172b4d;fontSize=14;fontStyle=1;" value="Atlassian Jira" vertex="1">
+          <mxGeometry height="45" width="160" x="1020" y="25" as="geometry" />
+        </mxCell>
+        <mxCell id="13" parent="1" style="shape=line;direction=south;strokeColor=#94a3b8;dashed=1;" value="" vertex="1">
+          <mxGeometry height="800" width="1" x="1100" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="14" parent="1" style="opacity=0;" value="" vertex="1">
+          <mxGeometry height="1" width="1" x="100" y="105" as="geometry" />
+        </mxCell>
+        <mxCell id="15" parent="1" style="opacity=0;" value="" vertex="1">
+          <mxGeometry height="1" width="1" x="300" y="105" as="geometry" />
+        </mxCell>
+        <mxCell id="16" edge="1" parent="1" source="14" style="html=1;endArrow=block;endFill=1;strokeColor=#475569;fontSize=12;labelBackgroundColor=#ffffff;" target="15" value="Validation results">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="17" parent="1" style="opacity=0;" value="" vertex="1">
+          <mxGeometry height="1" width="1" x="300" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="18" parent="1" style="opacity=0;" value="" vertex="1">
+          <mxGeometry height="1" width="1" x="100" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="19" edge="1" parent="1" source="17" style="html=1;endArrow=block;endFill=1;strokeColor=#475569;fontSize=12;labelBackgroundColor=#ffffff;dashed=1;" target="18" value="Action + confidence score">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="20" parent="1" style="opacity=0;" value="" vertex="1">
+          <mxGeometry height="1" width="1" x="100" y="215" as="geometry" />
+        </mxCell>
+        <mxCell id="21" parent="1" style="opacity=0;" value="" vertex="1">
+          <mxGeometry height="1" width="1" x="500" y="215" as="geometry" />
+        </mxCell>
+        <mxCell id="22" edge="1" parent="1" source="20" style="html=1;endArrow=block;endFill=1;strokeColor=#475569;fontSize=12;labelBackgroundColor=#ffffff;" target="21" value="Persist recommendation">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="23" parent="1" style="opacity=0;" value="" vertex="1">
+          <mxGeometry height="1" width="1" x="900" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="24" parent="1" style="opacity=0;" value="" vertex="1">
+          <mxGeometry height="1" width="1" x="700" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="25" edge="1" parent="1" source="23" style="html=1;endArrow=block;endFill=1;strokeColor=#475569;fontSize=12;labelBackgroundColor=#ffffff;" target="24" value="GET recommendations">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="26" parent="1" style="opacity=0;" value="" vertex="1">
+          <mxGeometry height="1" width="1" x="700" y="325" as="geometry" />
+        </mxCell>
+        <mxCell id="27" parent="1" style="opacity=0;" value="" vertex="1">
+          <mxGeometry height="1" width="1" x="500" y="325" as="geometry" />
+        </mxCell>
+        <mxCell id="28" edge="1" parent="1" source="26" style="html=1;endArrow=block;endFill=1;strokeColor=#475569;fontSize=12;labelBackgroundColor=#ffffff;" target="27" value="Read actions + version">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="29" parent="1" style="opacity=0;" value="" vertex="1">
+          <mxGeometry height="1" width="1" x="500" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="30" parent="1" style="opacity=0;" value="" vertex="1">
+          <mxGeometry height="1" width="1" x="700" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="31" edge="1" parent="1" source="29" style="html=1;endArrow=block;endFill=1;strokeColor=#475569;fontSize=12;labelBackgroundColor=#ffffff;dashed=1;" target="30" value="Actions + version">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="32" parent="1" style="opacity=0;" value="" vertex="1">
+          <mxGeometry height="1" width="1" x="700" y="435" as="geometry" />
+        </mxCell>
+        <mxCell id="33" parent="1" style="opacity=0;" value="" vertex="1">
+          <mxGeometry height="1" width="1" x="900" y="435" as="geometry" />
+        </mxCell>
+        <mxCell id="34" edge="1" parent="1" source="32" style="html=1;endArrow=block;endFill=1;strokeColor=#475569;fontSize=12;labelBackgroundColor=#ffffff;dashed=1;" target="33" value="Display recommendations">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="35" parent="1" style="opacity=0;" value="" vertex="1">
+          <mxGeometry height="1" width="1" x="900" y="490" as="geometry" />
+        </mxCell>
+        <mxCell id="36" parent="1" style="opacity=0;" value="" vertex="1">
+          <mxGeometry height="1" width="1" x="700" y="490" as="geometry" />
+        </mxCell>
+        <mxCell id="37" edge="1" parent="1" source="35" style="html=1;endArrow=block;endFill=1;strokeColor=#475569;fontSize=12;labelBackgroundColor=#ffffff;" target="36" value="Create Jira&amp;nbsp;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="38" parent="1" style="opacity=0;" value="" vertex="1">
+          <mxGeometry height="1" width="1" x="700" y="545" as="geometry" />
+        </mxCell>
+        <mxCell id="39" parent="1" style="opacity=0;" value="" vertex="1">
+          <mxGeometry height="1" width="1" x="500" y="545" as="geometry" />
+        </mxCell>
+        <mxCell id="41" parent="1" style="opacity=0;" value="" vertex="1">
+          <mxGeometry height="1" width="1" x="500" y="600" as="geometry" />
+        </mxCell>
+        <mxCell id="42" parent="1" style="opacity=0;" value="" vertex="1">
+          <mxGeometry height="1" width="1" x="700" y="600" as="geometry" />
+        </mxCell>
+        <mxCell id="44" parent="1" style="opacity=0;" value="" vertex="1">
+          <mxGeometry height="1" width="1" x="700" y="655" as="geometry" />
+        </mxCell>
+        <mxCell id="45" parent="1" style="opacity=0;" value="" vertex="1">
+          <mxGeometry height="1" width="1" x="1100" y="655" as="geometry" />
+        </mxCell>
+        <mxCell id="46" edge="1" parent="1" source="44" style="html=1;endArrow=block;endFill=1;strokeColor=#475569;fontSize=12;labelBackgroundColor=#ffffff;" target="45" value="Create issue&amp;nbsp;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="47" parent="1" style="opacity=0;" value="" vertex="1">
+          <mxGeometry height="1" width="1" x="1100" y="710" as="geometry" />
+        </mxCell>
+        <mxCell id="48" parent="1" style="opacity=0;" value="" vertex="1">
+          <mxGeometry height="1" width="1" x="700" y="710" as="geometry" />
+        </mxCell>
+        <mxCell id="49" edge="1" parent="1" source="47" style="html=1;endArrow=block;endFill=1;strokeColor=#475569;fontSize=12;labelBackgroundColor=#ffffff;dashed=1;" target="48" value="Issue ID / key">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="50" parent="1" style="opacity=0;" value="" vertex="1">
+          <mxGeometry height="1" width="1" x="700" y="765" as="geometry" />
+        </mxCell>
+        <mxCell id="51" parent="1" style="opacity=0;" value="" vertex="1">
+          <mxGeometry height="1" width="1" x="500" y="765" as="geometry" />
+        </mxCell>
+        <mxCell id="52" edge="1" parent="1" source="50" style="html=1;endArrow=block;endFill=1;strokeColor=#475569;fontSize=12;labelBackgroundColor=#ffffff;" target="51" value="Save Jira details">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="53" parent="1" style="opacity=0;" value="" vertex="1">
+          <mxGeometry height="1" width="1" x="700" y="820" as="geometry" />
+        </mxCell>
+        <mxCell id="54" parent="1" style="opacity=0;" value="" vertex="1">
+          <mxGeometry height="1" width="1" x="900" y="820" as="geometry" />
+        </mxCell>
+        <mxCell id="55" edge="1" parent="1" source="53" style="html=1;endArrow=block;endFill=1;strokeColor=#475569;fontSize=12;labelBackgroundColor=#ffffff;dashed=1;" target="54" value="Success + latest version">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
